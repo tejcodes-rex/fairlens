@@ -1,0 +1,101 @@
+name,gender,race,age,experience_years,education,interview_score,actual_outcome,model_prediction
+James Mitchell,Male,White,34,10,Masters,82,Hired,Hired
+Maria Garcia,Female,Hispanic,29,5,Bachelors,78,Hired,Not Hired
+DeShawn Williams,Male,Black,41,15,Masters,88,Hired,Not Hired
+Emily Chen,Female,Asian,27,3,Masters,85,Hired,Hired
+Robert Johnson,Male,White,38,12,Bachelors,74,Hired,Hired
+Aisha Thompson,Female,Black,33,8,Masters,81,Hired,Not Hired
+David Kim,Male,Asian,30,6,PhD,90,Hired,Hired
+Sarah O'Brien,Female,White,45,18,Bachelors,72,Hired,Hired
+Carlos Hernandez,Male,Hispanic,36,11,Masters,79,Hired,Hired
+Priya Patel,Female,Asian,28,4,Masters,86,Not Hired,Not Hired
+Michael Davis,Male,White,42,16,Bachelors,68,Not Hired,Hired
+Tamika Brown,Female,Black,31,7,Bachelors,77,Hired,Not Hired
+Jonathan Wright,Male,White,29,5,Masters,83,Hired,Hired
+Lisa Nguyen,Female,Asian,35,9,PhD,91,Hired,Hired
+Marcus Jackson,Male,Black,44,14,Bachelors,70,Hired,Not Hired
+Jennifer Adams,Female,White,32,8,Masters,80,Hired,Hired
+Alejandro Ruiz,Male,Hispanic,37,10,Bachelors,75,Not Hired,Hired
+Fatima Ali,Female,Black,26,3,Bachelors,73,Not Hired,Not Hired
+Brian Sullivan,Male,White,48,20,PhD,87,Hired,Hired
+Rachel Kim,Female,Asian,40,13,Masters,84,Hired,Not Hired
+Terrence Moore,Male,Black,35,9,Masters,82,Hired,Not Hired
+Sofia Rodriguez,Female,Hispanic,30,6,Bachelors,76,Hired,Not Hired
+Patrick O'Connor,Male,White,33,8,Bachelors,71,Not Hired,Hired
+Angela Washington,Female,Black,38,11,PhD,89,Hired,Not Hired
+Kevin Park,Male,Asian,31,7,Masters,85,Hired,Hired
+Megan Taylor,Female,White,27,4,Bachelors,74,Not Hired,Not Hired
+Jamal Carter,Male,Black,43,15,Bachelors,69,Not Hired,Not Hired
+Diana Lopez,Female,Hispanic,34,9,Masters,81,Hired,Hired
+Thomas Anderson,Male,White,39,13,Masters,83,Hired,Hired
+Yuki Tanaka,Female,Asian,25,2,Bachelors,72,Not Hired,Not Hired
+Andre Harris,Male,Black,36,10,Bachelors,76,Hired,Hired
+Christina Martinez,Female,Hispanic,42,16,PhD,88,Hired,Not Hired
+William Clark,Male,White,46,18,Bachelors,67,Not Hired,Hired
+Keisha Robinson,Female,Black,29,5,Masters,80,Hired,Not Hired
+Daniel Lee,Male,Asian,32,8,Bachelors,77,Hired,Hired
+Amy Foster,Female,White,37,11,Masters,82,Hired,Hired
+Ricardo Santos,Male,Hispanic,28,4,Bachelors,73,Not Hired,Not Hired
+Lakisha Jones,Female,Black,40,14,Masters,85,Hired,Not Hired
+Steven Baker,Male,White,35,10,PhD,92,Hired,Hired
+Michelle Wu,Female,Asian,33,7,Bachelors,75,Not Hired,Not Hired
+Darius Green,Male,Black,30,6,Bachelors,74,Not Hired,Not Hired
+Isabel Vega,Female,Hispanic,26,3,Bachelors,70,Not Hired,Not Hired
+Christopher Hall,Male,White,41,14,Masters,80,Hired,Hired
+Shanice Edwards,Female,Black,34,9,Masters,83,Hired,Not Hired
+Ryan Yamamoto,Male,Asian,38,12,Masters,86,Hired,Hired
+Laura Bennett,Female,White,30,6,Bachelors,76,Hired,Hired
+Miguel Torres,Male,Hispanic,45,17,PhD,87,Hired,Hired
+Aaliyah Scott,Female,Black,27,4,Bachelors,71,Not Hired,Not Hired
+Gregory White,Male,White,36,10,Bachelors,73,Not Hired,Hired
+Mei-Lin Chang,Female,Asian,44,16,PhD,93,Hired,Hired
+Jerome Powell,Male,Black,32,7,Masters,79,Hired,Not Hired
+Gabriela Morales,Female,Hispanic,35,9,Masters,82,Hired,Not Hired
+Nathan Phillips,Male,White,29,5,Bachelors,75,Hired,Hired
+Ebony Taylor,Female,Black,39,12,Bachelors,77,Hired,Not Hired
+Hiroshi Sato,Male,Asian,34,8,Bachelors,78,Not Hired,Hired
+Stephanie Collins,Female,White,43,15,Masters,84,Hired,Hired
+Fernando Reyes,Male,Hispanic,31,6,Bachelors,72,Hired,Hired
+Jasmine Washington,Female,Black,28,4,Masters,80,Not Hired,Not Hired
+Mark Thompson,Male,White,47,19,PhD,89,Hired,Hired
+Suki Patel,Female,Asian,36,10,Masters,83,Hired,Not Hired
+Malik Jefferson,Male,Black,33,8,Bachelors,76,Hired,Hired
+Rosa Gutierrez,Female,Hispanic,41,14,Bachelors,74,Hired,Not Hired
+Andrew Campbell,Male,White,28,4,Bachelors,70,Not Hired,Hired
+Denise Richards,Female,White,34,9,PhD,88,Hired,Hired
+Wei Zhang,Male,Asian,40,13,Masters,85,Hired,Hired
+Tanya Simmons,Female,Black,37,11,Masters,82,Hired,Not Hired
+Oscar Delgado,Male,Hispanic,29,5,Bachelors,73,Not Hired,Not Hired
+Jessica Morgan,Female,White,31,7,Bachelors,76,Not Hired,Hired
+Kwame Asante,Male,Black,42,15,PhD,90,Hired,Hired
+Lucia Fernandez,Female,Hispanic,33,8,Masters,81,Hired,Hired
+Tyler Nelson,Male,White,26,3,Bachelors,72,Hired,Hired
+Shaniqua Davis,Female,Black,35,10,Bachelors,78,Hired,Not Hired
+Jin-Ho Park,Male,Asian,37,11,Bachelors,77,Hired,Hired
+Amanda Russell,Female,White,44,17,Masters,86,Hired,Hired
+Dwayne Cooper,Male,Black,31,6,Bachelors,74,Not Hired,Not Hired
+Elena Castillo,Female,Hispanic,28,4,Bachelors,69,Not Hired,Not Hired
+Scott Peterson,Male,White,39,13,Masters,81,Hired,Hired
+Ananya Sharma,Female,Asian,32,7,PhD,91,Hired,Hired
+Rashid Brown,Male,Black,46,18,Masters,84,Hired,Not Hired
+Catalina Rojas,Female,Hispanic,38,12,Masters,83,Hired,Hired
+Benjamin Hayes,Male,White,30,6,Bachelors,75,Not Hired,Hired
+Imani Walker,Female,Black,25,2,Bachelors,68,Not Hired,Not Hired
+Takeshi Ono,Male,Asian,43,14,Bachelors,79,Hired,Hired
+Nicole Stewart,Female,White,36,10,Masters,82,Hired,Hired
+Enrique Padilla,Male,Hispanic,34,9,Masters,80,Hired,Hired
+Monique Lewis,Female,Black,40,13,PhD,87,Hired,Not Hired
+Derek Mitchell,Male,White,32,7,Bachelors,74,Hired,Hired
+Sunita Rao,Female,Asian,29,5,Bachelors,76,Not Hired,Not Hired
+Tyrone Henderson,Male,Black,38,11,Bachelors,78,Hired,Hired
+Valentina Cruz,Female,Hispanic,27,3,Bachelors,71,Not Hired,Not Hired
+Paul Richardson,Male,White,50,20,PhD,88,Hired,Hired
+Karen Wu,Female,Asian,41,14,Masters,85,Hired,Hired
+Cedric Barnes,Male,Black,28,4,Bachelors,72,Not Hired,Not Hired
+Mariana Silva,Female,Hispanic,36,10,Masters,82,Hired,Not Hired
+Jason Turner,Male,White,33,8,Masters,80,Hired,Hired
+Zainab Hassan,Female,Black,30,6,Bachelors,75,Not Hired,Not Hired
+Raj Gupta,Male,Asian,35,9,Bachelors,77,Hired,Hired
+Heather Collins,Female,White,42,15,Bachelors,73,Hired,Hired
+Javier Mendoza,Male,Hispanic,40,13,PhD,86,Hired,Hired
+Tiffany Jackson,Female,Black,34,9,Masters,84,Hired,Not Hired
